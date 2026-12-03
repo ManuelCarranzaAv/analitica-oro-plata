@@ -1,6 +1,6 @@
 {
   "metal": "silver",
-  "generated_at": "2026-12-02T09:36:28.598730+00:00",
+  "generated_at": "2026-12-03T13:58:50.551032+00:00",
   "origin": "2026-10-31",
   "target_month": "2026-11-30",
   "source_price_month": "2026-09-30",
@@ -23,27 +23,45 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "silver",
-    "as_of": "2026-12-02T09:36:28.523546+00:00",
+    "as_of": "2026-12-03T13:58:50.478472+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
-    "analyzed": 5,
-    "relevant": 5,
-    "pending": 0,
+    "analyzed": 3,
+    "relevant": 3,
+    "pending": 2,
     "missing_articles": 0,
-    "mean_sentiment": 0.5,
+    "mean_sentiment": 0.8333333333333334,
     "tone": "Positivo",
     "news_ids": [
+      "42f4b589ed3de6c7725c654449acfc87c47597badcdfdcfb760c1e8217d8e3d2",
+      "db503eedf7d5ac24c8bda0f792cd71a38afb0cac37cb42fcb72402dd697e8168",
       "146fc1bf9dc3069a63de87d875893d13edefd439b7428afe61e20a68971c716d",
       "b11258a3d8fb403071af2206e364af111297e261e566026dd6fc7c9643feeddc",
-      "39409f83657f691f7371451507237b53a53ea75a4bdefb681a81207a9807b851",
-      "6ddc025a48658eb7245177ccdfcda49cded092e64136af2330ffe8b0e44fa2f0",
-      "80bf2fd979052acdcad303365ccd6705fc2532077724512170d30695ce808582"
+      "39409f83657f691f7371451507237b53a53ea75a4bdefb681a81207a9807b851"
     ],
     "providers": {
-      "gemini-3.1-flash-lite": 5
+      "gemini-3.1-flash-lite": 3
     },
     "article_audit": [
+      {
+        "id": "42f4b589ed3de6c7725c654449acfc87c47597badcdfdcfb760c1e8217d8e3d2",
+        "published_at": "2026-12-02T22:54:05+00:00",
+        "fetched_at": "2026-12-03T13:58:01.075604+00:00",
+        "analyzed_at": null,
+        "relevant": null,
+        "score": null,
+        "provider": null
+      },
+      {
+        "id": "db503eedf7d5ac24c8bda0f792cd71a38afb0cac37cb42fcb72402dd697e8168",
+        "published_at": "2026-12-02T14:13:17+00:00",
+        "fetched_at": "2026-12-03T13:58:01.075604+00:00",
+        "analyzed_at": null,
+        "relevant": null,
+        "score": null,
+        "provider": null
+      },
       {
         "id": "146fc1bf9dc3069a63de87d875893d13edefd439b7428afe61e20a68971c716d",
         "published_at": "2026-12-01T22:46:58+00:00",
@@ -70,39 +88,21 @@
         "relevant": true,
         "score": 1.0,
         "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "6ddc025a48658eb7245177ccdfcda49cded092e64136af2330ffe8b0e44fa2f0",
-        "published_at": "2026-11-30T22:21:45+00:00",
-        "fetched_at": "2026-12-02T09:35:05.394227+00:00",
-        "analyzed_at": "2026-12-02T09:36:26.251922+00:00",
-        "relevant": true,
-        "score": -1.0,
-        "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "80bf2fd979052acdcad303365ccd6705fc2532077724512170d30695ce808582",
-        "published_at": "2026-11-30T15:35:59+00:00",
-        "fetched_at": "2026-12-01T00:29:02.795127+00:00",
-        "analyzed_at": "2026-12-01T00:29:49.909144+00:00",
-        "relevant": true,
-        "score": 1.0,
-        "provider": "gemini-3.1-flash-lite"
       }
     ],
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
     "role": "Contexto actual y escenario experimental separado; no modifica la predicción XGBoost evaluada."
   },
-  "news_reading": "El tono de las noticias discrepa de la tendencia mensual: conviene revisar la evidencia antes de interpretar la señal.",
+  "news_reading": "El tono de las noticias discrepa de la tendencia mensual: conviene revisar la evidencia antes de interpretar la señal. El lote todavía está incompleto.",
   "hybrid": {
     "version": "hybrid_scenario_v1",
     "status": "blocked",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-02T09:36:28.599014+00:00",
+    "generated_at": "2026-12-03T13:58:50.551270+00:00",
     "base_origin": "2026-10-31",
     "target_month": "2026-11-30",
-    "news_as_of": "2026-12-02T09:36:28.523546+00:00",
+    "news_as_of": "2026-12-03T13:58:50.478472+00:00",
     "metal": "silver",
     "baseline_probabilities": {
       "Bajista": 0.5940732955932617,
@@ -130,7 +130,10 @@
     "reasons": [
       "La predicción base no corresponde al mes objetivo actualmente vigente.",
       "Las noticias no pertenecen a una lectura actual del mes objetivo.",
-      "La fecha de un análisis antecede a su publicación o captura."
+      "Falta completar o fechar el análisis de una de las cinco noticias.",
+      "La fecha de un análisis antecede a su publicación o captura.",
+      "Se requieren cinco noticias analizadas antes de combinar la predicción.",
+      "La cobertura declarada no coincide con los cinco análisis auditados."
     ],
     "baseline_reasons": [
       "Predicción vencida o desactualizada: actualizar datos y reentrenar.",
@@ -146,8 +149,8 @@
       "max_snapshot_age_hours": 24,
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
-      "relevant_articles": 5,
-      "mean_sentiment": 0.5
+      "relevant_articles": 3,
+      "mean_sentiment": 0.8333333333333334
     },
     "limitations": [
       "Escenario experimental con probabilidades orientativas: no fue entrenado ni validado temporalmente.",
