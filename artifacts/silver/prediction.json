@@ -1,49 +1,59 @@
 {
   "metal": "silver",
-  "generated_at": "2026-12-03T13:58:50.551032+00:00",
-  "origin": "2026-10-31",
-  "target_month": "2026-11-30",
-  "source_price_month": "2026-09-30",
-  "trend": "Bajista",
+  "generated_at": "2026-12-03T16:20:07.730111+00:00",
+  "origin": "2026-11-30",
+  "target_month": "2026-12-31",
+  "source_price_month": "2026-10-31",
+  "trend": "Alcista",
   "probabilities": {
-    "Bajista": 0.5940732955932617,
-    "Neutral": 0.1508159339427948,
-    "Alcista": 0.2551107704639435
+    "Bajista": 0.3640877604484558,
+    "Neutral": 0.1204405352473259,
+    "Alcista": 0.5154716968536377
   },
-  "max_probability": 0.5940732955932617,
-  "volatility_12m": 0.6141006416759508,
+  "max_probability": 0.5154716968536377,
+  "volatility_12m": 0.6226023942512202,
   "risk": "Alto",
-  "risk_score": 4,
+  "risk_score": 5,
   "signal": "Abstenerse",
   "reasons": [
-    "Predicción vencida o desactualizada: actualizar datos y reentrenar.",
+    "Evidencia predictiva insuficiente según regla de 55%.",
     "Volatilidad anualizada de 12 retornos mensuales >= 30%.",
-    "Caída desde máximo de 12 meses >= 15%."
+    "Caída desde máximo de 12 meses >= 15%.",
+    "La mayor probabilidad del modelo es inferior a 55%."
   ],
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "silver",
-    "as_of": "2026-12-03T13:58:50.478472+00:00",
+    "as_of": "2026-12-03T16:20:07.675018+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
-    "analyzed": 3,
-    "relevant": 3,
-    "pending": 2,
+    "analyzed": 2,
+    "relevant": 2,
+    "pending": 3,
     "missing_articles": 0,
-    "mean_sentiment": 0.8333333333333334,
+    "mean_sentiment": 0.75,
     "tone": "Positivo",
     "news_ids": [
+      "199178427d6fcb11cae31b66e227bb5da6624334b15462dca70b56eb3fd98829",
       "42f4b589ed3de6c7725c654449acfc87c47597badcdfdcfb760c1e8217d8e3d2",
       "db503eedf7d5ac24c8bda0f792cd71a38afb0cac37cb42fcb72402dd697e8168",
       "146fc1bf9dc3069a63de87d875893d13edefd439b7428afe61e20a68971c716d",
-      "b11258a3d8fb403071af2206e364af111297e261e566026dd6fc7c9643feeddc",
-      "39409f83657f691f7371451507237b53a53ea75a4bdefb681a81207a9807b851"
+      "b11258a3d8fb403071af2206e364af111297e261e566026dd6fc7c9643feeddc"
     ],
     "providers": {
-      "gemini-3.1-flash-lite": 3
+      "gemini-3.1-flash-lite": 2
     },
     "article_audit": [
+      {
+        "id": "199178427d6fcb11cae31b66e227bb5da6624334b15462dca70b56eb3fd98829",
+        "published_at": "2026-12-03T13:54:58+00:00",
+        "fetched_at": "2026-12-03T16:19:55.688839+00:00",
+        "analyzed_at": null,
+        "relevant": null,
+        "score": null,
+        "provider": null
+      },
       {
         "id": "42f4b589ed3de6c7725c654449acfc87c47597badcdfdcfb760c1e8217d8e3d2",
         "published_at": "2026-12-02T22:54:05+00:00",
@@ -79,43 +89,34 @@
         "relevant": true,
         "score": 1.0,
         "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "39409f83657f691f7371451507237b53a53ea75a4bdefb681a81207a9807b851",
-        "published_at": "2026-12-01T07:53:02+00:00",
-        "fetched_at": "2026-11-27T20:23:40.866171+00:00",
-        "analyzed_at": "2026-11-27T20:24:24.796248+00:00",
-        "relevant": true,
-        "score": 1.0,
-        "provider": "gemini-3.1-flash-lite"
       }
     ],
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
     "role": "Contexto actual y escenario experimental separado; no modifica la predicción XGBoost evaluada."
   },
-  "news_reading": "El tono de las noticias discrepa de la tendencia mensual: conviene revisar la evidencia antes de interpretar la señal. El lote todavía está incompleto.",
+  "news_reading": "El tono de las noticias coincide con la dirección de la tendencia; no aumenta por sí mismo la probabilidad del modelo. El lote todavía está incompleto.",
   "hybrid": {
     "version": "hybrid_scenario_v1",
     "status": "blocked",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-03T13:58:50.551270+00:00",
-    "base_origin": "2026-10-31",
-    "target_month": "2026-11-30",
-    "news_as_of": "2026-12-03T13:58:50.478472+00:00",
+    "generated_at": "2026-12-03T16:20:07.730385+00:00",
+    "base_origin": "2026-11-30",
+    "target_month": "2026-12-31",
+    "news_as_of": "2026-12-03T16:20:07.675018+00:00",
     "metal": "silver",
     "baseline_probabilities": {
-      "Bajista": 0.5940732955932617,
-      "Neutral": 0.1508159339427948,
-      "Alcista": 0.2551107704639435
+      "Bajista": 0.3640877604484558,
+      "Neutral": 0.1204405352473259,
+      "Alcista": 0.5154716968536377
     },
     "hybrid_probabilities": {
-      "Bajista": 0.5940732955932617,
-      "Neutral": 0.1508159339427948,
-      "Alcista": 0.2551107704639435
+      "Bajista": 0.3640877604484558,
+      "Neutral": 0.1204405352473259,
+      "Alcista": 0.5154716968536377
     },
-    "baseline_trend": "Bajista",
-    "trend": "Bajista",
+    "baseline_trend": "Alcista",
+    "trend": "Alcista",
     "requested_weight": 0.15,
     "applied_weight": 0.0,
     "probability_changes": {
@@ -123,22 +124,21 @@
       "Neutral": 0.0,
       "Alcista": 0.0
     },
-    "baseline_confidence": 0.5940732955932617,
+    "baseline_confidence": 0.5154716968536377,
     "signal": "Abstenerse",
     "risk": "Alto",
     "decision_uses_hybrid": false,
     "reasons": [
-      "La predicción base no corresponde al mes objetivo actualmente vigente.",
-      "Las noticias no pertenecen a una lectura actual del mes objetivo.",
       "Falta completar o fechar el análisis de una de las cinco noticias.",
-      "La fecha de un análisis antecede a su publicación o captura.",
       "Se requieren cinco noticias analizadas antes de combinar la predicción.",
+      "Se requieren al menos tres noticias relevantes con sentimiento válido para este metal.",
       "La cobertura declarada no coincide con los cinco análisis auditados."
     ],
     "baseline_reasons": [
-      "Predicción vencida o desactualizada: actualizar datos y reentrenar.",
+      "Evidencia predictiva insuficiente según regla de 55%.",
       "Volatilidad anualizada de 12 retornos mensuales >= 30%.",
-      "Caída desde máximo de 12 meses >= 15%."
+      "Caída desde máximo de 12 meses >= 15%.",
+      "La mayor probabilidad del modelo es inferior a 55%."
     ],
     "parameters": {
       "requested_weight": 0.15,
@@ -149,8 +149,8 @@
       "max_snapshot_age_hours": 24,
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
-      "relevant_articles": 3,
-      "mean_sentiment": 0.8333333333333334
+      "relevant_articles": 2,
+      "mean_sentiment": 0.75
     },
     "limitations": [
       "Escenario experimental con probabilidades orientativas: no fue entrenado ni validado temporalmente.",
