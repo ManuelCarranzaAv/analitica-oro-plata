@@ -1,6 +1,6 @@
 {
   "metal": "gold",
-  "generated_at": "2026-12-06T19:34:06.447695+00:00",
+  "generated_at": "2026-12-08T00:54:12.777235+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -25,7 +25,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "gold",
-    "as_of": "2026-12-06T19:34:06.373747+00:00",
+    "as_of": "2026-12-08T00:54:12.706564+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -33,78 +33,78 @@
     "relevant": 5,
     "pending": 0,
     "missing_articles": 0,
-    "mean_sentiment": 0.4,
-    "tone": "Positivo",
+    "mean_sentiment": 0.0,
+    "tone": "Mixto / neutral",
     "news_ids": [
-      "0bf9e6c380f6b02915ec3dd7d6253fcbf53700fbf24c46052dc81a8f442c5dc0",
-      "b83f1113f97ee854369ededf0bc8bf19fb9ee9b4e2306e68bedf48bba76b943e",
-      "57a9a10cac2bcbf089561e7987e9cc38b41b560e51378ffc62221cb745f1d204",
-      "aa0e2dd500e3294437237f1015945df0b55b2d9f4faeffa4ec9e220818246dca",
-      "bb9f033eda72535055cae1f29b07145e5f4ec512c3d09793f9c9487e0d0b3c47"
+      "062f546830321895376a4a9d7aeddbe4b75a0460a619068ba937c10996f338a9",
+      "a81b084e4a6decd9b20d142bf8765d78d24aa5c7d774428e6bb386751d4d7e78",
+      "eb201b396ef95edfbc5da6dc088cebd8618214d28a168f82f229eb4d92a6253f",
+      "04ad5078920337a8eb4026478a3199713b515a66d2c0dff3954277877c56246a",
+      "8fe082150fd145c2b04280256a5885b17a82127134627fe14694dc32ac0a0b3f"
     ],
     "providers": {
       "gemini-3.1-flash-lite": 5
     },
     "article_audit": [
       {
-        "id": "0bf9e6c380f6b02915ec3dd7d6253fcbf53700fbf24c46052dc81a8f442c5dc0",
-        "published_at": "2026-12-04T22:24:19+00:00",
-        "fetched_at": "2026-12-05T19:37:23.896380+00:00",
-        "analyzed_at": "2026-12-05T19:37:27.145542+00:00",
+        "id": "062f546830321895376a4a9d7aeddbe4b75a0460a619068ba937c10996f338a9",
+        "published_at": "2026-12-07T21:00:22+00:00",
+        "fetched_at": "2026-12-08T00:52:38.996007+00:00",
+        "analyzed_at": "2026-12-08T00:52:41.799537+00:00",
+        "relevant": true,
+        "score": -1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
+      {
+        "id": "a81b084e4a6decd9b20d142bf8765d78d24aa5c7d774428e6bb386751d4d7e78",
+        "published_at": "2026-12-07T19:12:22+00:00",
+        "fetched_at": "2026-12-08T00:52:38.996007+00:00",
+        "analyzed_at": "2026-12-08T00:53:40.054954+00:00",
+        "relevant": true,
+        "score": -0.5,
+        "provider": "gemini-3.1-flash-lite"
+      },
+      {
+        "id": "eb201b396ef95edfbc5da6dc088cebd8618214d28a168f82f229eb4d92a6253f",
+        "published_at": "2026-12-07T18:39:47+00:00",
+        "fetched_at": "2026-12-08T00:52:38.996007+00:00",
+        "analyzed_at": "2026-12-08T00:53:45.059966+00:00",
         "relevant": true,
         "score": 1.0,
         "provider": "gemini-3.1-flash-lite"
       },
       {
-        "id": "b83f1113f97ee854369ededf0bc8bf19fb9ee9b4e2306e68bedf48bba76b943e",
-        "published_at": "2026-12-04T21:28:22+00:00",
-        "fetched_at": "2026-12-04T19:58:21.716580+00:00",
-        "analyzed_at": "2026-12-04T19:59:03.919365+00:00",
-        "relevant": true,
-        "score": 1.0,
-        "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "57a9a10cac2bcbf089561e7987e9cc38b41b560e51378ffc62221cb745f1d204",
-        "published_at": "2026-12-04T21:18:59+00:00",
-        "fetched_at": "2026-12-05T19:37:23.896380+00:00",
-        "analyzed_at": "2026-12-05T19:37:39.672487+00:00",
+        "id": "04ad5078920337a8eb4026478a3199713b515a66d2c0dff3954277877c56246a",
+        "published_at": "2026-12-07T17:44:44+00:00",
+        "fetched_at": "2026-12-08T00:52:38.996007+00:00",
+        "analyzed_at": "2026-12-08T00:53:59.983515+00:00",
         "relevant": true,
         "score": 0.0,
         "provider": "gemini-3.1-flash-lite"
       },
       {
-        "id": "aa0e2dd500e3294437237f1015945df0b55b2d9f4faeffa4ec9e220818246dca",
-        "published_at": "2026-12-04T19:12:00+00:00",
-        "fetched_at": "2026-12-04T19:58:21.716580+00:00",
-        "analyzed_at": "2026-12-04T19:58:51.072342+00:00",
+        "id": "8fe082150fd145c2b04280256a5885b17a82127134627fe14694dc32ac0a0b3f",
+        "published_at": "2026-12-07T15:57:06+00:00",
+        "fetched_at": "2026-12-08T00:52:38.996007+00:00",
+        "analyzed_at": "2026-12-08T00:54:10.618389+00:00",
         "relevant": true,
-        "score": 1.0,
-        "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "bb9f033eda72535055cae1f29b07145e5f4ec512c3d09793f9c9487e0d0b3c47",
-        "published_at": "2026-12-04T18:21:03+00:00",
-        "fetched_at": "2026-12-04T19:58:21.716580+00:00",
-        "analyzed_at": "2026-12-04T19:58:38.621818+00:00",
-        "relevant": true,
-        "score": -1.0,
+        "score": 0.5,
         "provider": "gemini-3.1-flash-lite"
       }
     ],
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
     "role": "Contexto actual y escenario experimental separado; no modifica la predicción XGBoost evaluada."
   },
-  "news_reading": "El tono de las noticias coincide con la dirección de la tendencia; no aumenta por sí mismo la probabilidad del modelo.",
+  "news_reading": "El contraste entre noticias y tendencia no es concluyente.",
   "hybrid": {
     "version": "hybrid_scenario_v1",
-    "status": "blocked",
+    "status": "applied_experimental",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-06T19:34:06.450721+00:00",
+    "generated_at": "2026-12-08T00:54:12.779999+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-06T19:34:06.373747+00:00",
+    "news_as_of": "2026-12-08T00:54:12.706564+00:00",
     "metal": "gold",
     "baseline_probabilities": {
       "Bajista": 0.28441423177719116,
@@ -130,7 +130,7 @@
     "risk": "Alto",
     "decision_uses_hybrid": false,
     "reasons": [
-      "La fecha de un análisis antecede a su publicación o captura."
+      "Sentimiento agregado cero: el escenario coincide con XGBoost sin desplazar probabilidades."
     ],
     "baseline_reasons": [
       "XGBoost no superó ambos modelos de referencia en macro-F1 del holdout.",
@@ -149,7 +149,10 @@
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
       "relevant_articles": 5,
-      "mean_sentiment": 0.4
+      "mean_sentiment": 0.0,
+      "relevant_coverage": 1.0,
+      "transferred_probability": 0.0,
+      "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio."
     },
     "limitations": [
       "Escenario experimental con probabilidades orientativas: no fue entrenado ni validado temporalmente.",
