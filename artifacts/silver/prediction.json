@@ -1,6 +1,6 @@
 {
   "metal": "silver",
-  "generated_at": "2026-12-15T09:01:28.409603+00:00",
+  "generated_at": "2026-12-16T05:19:33.786382+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -24,7 +24,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "silver",
-    "as_of": "2026-12-15T09:01:28.335294+00:00",
+    "as_of": "2026-12-16T05:19:33.684910+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -35,16 +35,43 @@
     "mean_sentiment": 0.16,
     "tone": "Positivo",
     "news_ids": [
+      "9ec9cdad5ebebed312b8d5ef8e378f8ffa001903ec31d5da2de3cd90e1cca72c",
+      "68d2b9c93e77fa424c97e92e05c0cf6cdfbcab405139756456a854cc93e3fdd4",
+      "55ebaa68dff242e14322b76c6a4d89c4954e8e246007135d209f8325fa0f698f",
       "ebe0c9db91110c439c64da3bedd8ca0e23980f4027d2752d801a13fcb6fb3211",
-      "0507a910fe050fc53bdd6759ea80707b727b9aaa7a3ef1312ca20ab5a2c193db",
-      "c6836e076c285ebb087fba504521407c487a8a0e8883641e8027fdc52464f27e",
-      "ed28a4bdd4ec1128195db4c0d21eb06d47b188d1f268de279d64f7be54f7b45c",
-      "fdf6ef648ae01996f6442e5829093bfbe6605bd220b693b5a9a89bebd6b7d908"
+      "0507a910fe050fc53bdd6759ea80707b727b9aaa7a3ef1312ca20ab5a2c193db"
     ],
     "providers": {
       "gemini-3.1-flash-lite": 5
     },
     "article_audit": [
+      {
+        "id": "9ec9cdad5ebebed312b8d5ef8e378f8ffa001903ec31d5da2de3cd90e1cca72c",
+        "published_at": "2026-12-15T23:13:08+00:00",
+        "fetched_at": "2026-12-16T05:18:22.967923+00:00",
+        "analyzed_at": "2026-12-16T05:19:06.229196+00:00",
+        "relevant": true,
+        "score": 1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
+      {
+        "id": "68d2b9c93e77fa424c97e92e05c0cf6cdfbcab405139756456a854cc93e3fdd4",
+        "published_at": "2026-12-15T14:04:24+00:00",
+        "fetched_at": "2026-12-16T05:18:22.967923+00:00",
+        "analyzed_at": "2026-12-16T05:19:17.999461+00:00",
+        "relevant": true,
+        "score": 1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
+      {
+        "id": "55ebaa68dff242e14322b76c6a4d89c4954e8e246007135d209f8325fa0f698f",
+        "published_at": "2026-12-14T22:21:30+00:00",
+        "fetched_at": "2026-12-16T05:18:22.967923+00:00",
+        "analyzed_at": "2026-12-16T05:19:31.243604+00:00",
+        "relevant": true,
+        "score": -1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
       {
         "id": "ebe0c9db91110c439c64da3bedd8ca0e23980f4027d2752d801a13fcb6fb3211",
         "published_at": "2026-12-14T21:54:55+00:00",
@@ -62,33 +89,6 @@
         "relevant": true,
         "score": 0.8,
         "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "c6836e076c285ebb087fba504521407c487a8a0e8883641e8027fdc52464f27e",
-        "published_at": "2026-12-14T13:55:45+00:00",
-        "fetched_at": "2026-12-15T08:59:52.394569+00:00",
-        "analyzed_at": "2026-12-15T09:01:26.219059+00:00",
-        "relevant": true,
-        "score": -1.0,
-        "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "ed28a4bdd4ec1128195db4c0d21eb06d47b188d1f268de279d64f7be54f7b45c",
-        "published_at": "2026-12-11T22:02:29+00:00",
-        "fetched_at": "2026-12-12T04:39:08.455188+00:00",
-        "analyzed_at": "2026-12-12T04:39:24.129455+00:00",
-        "relevant": true,
-        "score": 1.0,
-        "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "fdf6ef648ae01996f6442e5829093bfbe6605bd220b693b5a9a89bebd6b7d908",
-        "published_at": "2026-12-11T13:51:20+00:00",
-        "fetched_at": "2026-12-12T04:39:08.455188+00:00",
-        "analyzed_at": "2026-12-12T04:39:54.848746+00:00",
-        "relevant": true,
-        "score": 1.0,
-        "provider": "gemini-3.1-flash-lite"
       }
     ],
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
@@ -100,10 +100,10 @@
     "status": "applied_experimental",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-15T09:01:28.409824+00:00",
+    "generated_at": "2026-12-16T05:19:33.786723+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-15T09:01:28.335294+00:00",
+    "news_as_of": "2026-12-16T05:19:33.684910+00:00",
     "metal": "silver",
     "baseline_probabilities": {
       "Bajista": 0.3640877604484558,
