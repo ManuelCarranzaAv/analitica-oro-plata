@@ -1,6 +1,6 @@
 {
   "metal": "silver",
-  "generated_at": "2026-12-20T16:25:04.436033+00:00",
+  "generated_at": "2026-12-21T20:31:58.503742+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -24,7 +24,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "silver",
-    "as_of": "2026-12-20T16:25:04.371433+00:00",
+    "as_of": "2026-12-21T20:31:58.403363+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -35,16 +35,25 @@
     "mean_sentiment": -0.3,
     "tone": "Negativo",
     "news_ids": [
+      "f9743b0a2aad48cfd4fb7f77090dcce0fc754387895d033a043673de45704232",
       "c6ae9dd4772de8e2b7b6b16f42ef37927e8b9e0d6c8e8470b41e2a3c29e4c414",
       "c0b818482f3b000537124bca7571cbe4eb233611387d7488448dcc6d9679d97b",
       "1fd5a4d1880e992fb320067a3589e947715c37a7644a6053ae036c1c603eb00a",
-      "63d4d70dcfc74bfcb60fcc3d592422d68be8b28317c65b4e19c5466bc9a20c42",
-      "303d1395d5d152a85914c135579548a18d022900c6e71f813f202f42dfaa6ad5"
+      "63d4d70dcfc74bfcb60fcc3d592422d68be8b28317c65b4e19c5466bc9a20c42"
     ],
     "providers": {
       "gemini-3.1-flash-lite": 5
     },
     "article_audit": [
+      {
+        "id": "f9743b0a2aad48cfd4fb7f77090dcce0fc754387895d033a043673de45704232",
+        "published_at": "2026-12-21T13:49:27+00:00",
+        "fetched_at": "2026-12-21T20:30:15.571803+00:00",
+        "analyzed_at": "2026-12-21T20:30:57.253485+00:00",
+        "relevant": true,
+        "score": -1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
       {
         "id": "c6ae9dd4772de8e2b7b6b16f42ef37927e8b9e0d6c8e8470b41e2a3c29e4c414",
         "published_at": "2026-12-18T22:36:19+00:00",
@@ -80,15 +89,6 @@
         "relevant": true,
         "score": 0.5,
         "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "303d1395d5d152a85914c135579548a18d022900c6e71f813f202f42dfaa6ad5",
-        "published_at": "2026-12-16T22:14:12+00:00",
-        "fetched_at": "2026-12-17T17:23:01.278446+00:00",
-        "analyzed_at": "2026-12-17T17:25:42.310866+00:00",
-        "relevant": true,
-        "score": -1.0,
-        "provider": "gemini-3.1-flash-lite"
       }
     ],
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
@@ -100,10 +100,10 @@
     "status": "applied_experimental",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-20T16:25:04.436200+00:00",
+    "generated_at": "2026-12-21T20:31:58.503990+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-20T16:25:04.371433+00:00",
+    "news_as_of": "2026-12-21T20:31:58.403363+00:00",
     "metal": "silver",
     "baseline_probabilities": {
       "Bajista": 0.3640877604484558,
