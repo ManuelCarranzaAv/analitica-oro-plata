@@ -1,6 +1,6 @@
 {
   "metal": "silver",
-  "generated_at": "2026-12-23T18:19:15.943090+00:00",
+  "generated_at": "2026-12-24T18:00:10.105346+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -24,7 +24,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "silver",
-    "as_of": "2026-12-23T18:19:15.887640+00:00",
+    "as_of": "2026-12-24T18:00:10.023207+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -32,60 +32,60 @@
     "relevant": 5,
     "pending": 0,
     "missing_articles": 0,
-    "mean_sentiment": -0.6,
+    "mean_sentiment": -0.2,
     "tone": "Negativo",
     "news_ids": [
-      "15930f46bb8759a3649870032915e3cd4e2a989fe213453142d78a2c4df7e6fe",
-      "41dd9ba3f1f4c2f5f05de522f900373c094273ead3a253403bce97cf9dee96b3",
-      "11097175b69f3a5380cc53948fb1ff91b60c6daaef0c97ba0f04b578eb149cbb",
-      "f9743b0a2aad48cfd4fb7f77090dcce0fc754387895d033a043673de45704232",
-      "c6ae9dd4772de8e2b7b6b16f42ef37927e8b9e0d6c8e8470b41e2a3c29e4c414"
+      "3764410991b950aae631b2a8ee62615e8141c809af4603c8db305ecbb352b11e",
+      "4744c78a78a686b6d598aab9b2c81b659cefdb3b13e227c29fbf4fc6eebf1ab0",
+      "a30633ebc8522fa7cb8541825e0bab58f75856a8aef889304c3ddb42fb96fa04",
+      "09cfb38fa1f42211a028e319441a74964129e307d3fcfc7e61c23b49404154cd",
+      "15930f46bb8759a3649870032915e3cd4e2a989fe213453142d78a2c4df7e6fe"
     ],
     "providers": {
       "gemini-3.1-flash-lite": 5
     },
     "article_audit": [
       {
-        "id": "15930f46bb8759a3649870032915e3cd4e2a989fe213453142d78a2c4df7e6fe",
-        "published_at": "2026-12-22T13:51:07+00:00",
-        "fetched_at": "2026-12-23T18:18:06.580216+00:00",
-        "analyzed_at": "2026-12-23T18:19:14.190932+00:00",
-        "relevant": true,
-        "score": -1.0,
-        "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "41dd9ba3f1f4c2f5f05de522f900373c094273ead3a253403bce97cf9dee96b3",
-        "published_at": "2026-12-21T22:12:38+00:00",
-        "fetched_at": "2026-12-22T18:24:34.149637+00:00",
-        "analyzed_at": "2026-12-22T18:25:15.827476+00:00",
-        "relevant": true,
-        "score": -1.0,
-        "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "11097175b69f3a5380cc53948fb1ff91b60c6daaef0c97ba0f04b578eb149cbb",
-        "published_at": "2026-12-21T21:51:55+00:00",
-        "fetched_at": "2026-12-22T18:24:34.149637+00:00",
-        "analyzed_at": "2026-12-22T18:25:29.014432+00:00",
+        "id": "3764410991b950aae631b2a8ee62615e8141c809af4603c8db305ecbb352b11e",
+        "published_at": "2026-12-24T13:54:45+00:00",
+        "fetched_at": "2026-12-24T17:58:46.661493+00:00",
+        "analyzed_at": "2026-12-24T17:59:03.856660+00:00",
         "relevant": true,
         "score": 1.0,
         "provider": "gemini-3.1-flash-lite"
       },
       {
-        "id": "f9743b0a2aad48cfd4fb7f77090dcce0fc754387895d033a043673de45704232",
-        "published_at": "2026-12-21T13:49:27+00:00",
-        "fetched_at": "2026-12-21T20:30:15.571803+00:00",
-        "analyzed_at": "2026-12-21T20:30:57.253485+00:00",
+        "id": "4744c78a78a686b6d598aab9b2c81b659cefdb3b13e227c29fbf4fc6eebf1ab0",
+        "published_at": "2026-12-23T20:58:04+00:00",
+        "fetched_at": "2026-12-24T17:58:46.661493+00:00",
+        "analyzed_at": "2026-12-24T17:59:41.625507+00:00",
+        "relevant": true,
+        "score": 1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
+      {
+        "id": "a30633ebc8522fa7cb8541825e0bab58f75856a8aef889304c3ddb42fb96fa04",
+        "published_at": "2026-12-23T14:08:23+00:00",
+        "fetched_at": "2026-12-24T17:58:46.661493+00:00",
+        "analyzed_at": "2026-12-24T17:59:54.533867+00:00",
         "relevant": true,
         "score": -1.0,
         "provider": "gemini-3.1-flash-lite"
       },
       {
-        "id": "c6ae9dd4772de8e2b7b6b16f42ef37927e8b9e0d6c8e8470b41e2a3c29e4c414",
-        "published_at": "2026-12-18T22:36:19+00:00",
-        "fetched_at": "2026-12-19T16:07:42.357484+00:00",
-        "analyzed_at": "2026-12-19T16:07:45.249037+00:00",
+        "id": "09cfb38fa1f42211a028e319441a74964129e307d3fcfc7e61c23b49404154cd",
+        "published_at": "2026-12-22T21:04:23+00:00",
+        "fetched_at": "2026-12-24T17:58:46.661493+00:00",
+        "analyzed_at": "2026-12-24T18:00:07.728746+00:00",
+        "relevant": true,
+        "score": -1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
+      {
+        "id": "15930f46bb8759a3649870032915e3cd4e2a989fe213453142d78a2c4df7e6fe",
+        "published_at": "2026-12-22T13:51:07+00:00",
+        "fetched_at": "2026-12-23T18:18:06.580216+00:00",
+        "analyzed_at": "2026-12-23T18:19:14.190932+00:00",
         "relevant": true,
         "score": -1.0,
         "provider": "gemini-3.1-flash-lite"
@@ -100,10 +100,10 @@
     "status": "applied_experimental",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-23T18:19:15.943278+00:00",
+    "generated_at": "2026-12-24T18:00:10.105626+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-23T18:19:15.887640+00:00",
+    "news_as_of": "2026-12-24T18:00:10.023207+00:00",
     "metal": "silver",
     "baseline_probabilities": {
       "Bajista": 0.3640877604484558,
@@ -111,18 +111,18 @@
       "Alcista": 0.5154716968536377
     },
     "hybrid_probabilities": {
-      "Bajista": 0.4104802131652832,
+      "Bajista": 0.37955191135406496,
       "Neutral": 0.1204405352473259,
-      "Alcista": 0.4690792441368103
+      "Alcista": 0.5000075459480285
     },
     "baseline_trend": "Alcista",
     "trend": "Alcista",
     "requested_weight": 0.15,
-    "applied_weight": 0.09,
+    "applied_weight": 0.03,
     "probability_changes": {
-      "Bajista": 0.046392452716827404,
+      "Bajista": 0.015464150905609153,
       "Neutral": 0.0,
-      "Alcista": -0.046392452716827404
+      "Alcista": -0.015464150905609153
     },
     "baseline_confidence": 0.5154716968536377,
     "signal": "Abstenerse",
@@ -147,9 +147,9 @@
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
       "relevant_articles": 5,
-      "mean_sentiment": -0.6,
+      "mean_sentiment": -0.2,
       "relevant_coverage": 1.0,
-      "transferred_probability": 0.04639245271682739,
+      "transferred_probability": 0.01546415090560913,
       "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio."
     },
     "limitations": [
