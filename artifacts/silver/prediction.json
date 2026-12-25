@@ -1,6 +1,6 @@
 {
   "metal": "silver",
-  "generated_at": "2026-12-24T18:00:10.105346+00:00",
+  "generated_at": "2026-12-25T18:00:52.120712+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -24,7 +24,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "silver",
-    "as_of": "2026-12-24T18:00:10.023207+00:00",
+    "as_of": "2026-12-25T18:00:52.012145+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -32,19 +32,28 @@
     "relevant": 5,
     "pending": 0,
     "missing_articles": 0,
-    "mean_sentiment": -0.2,
-    "tone": "Negativo",
+    "mean_sentiment": 0.2,
+    "tone": "Positivo",
     "news_ids": [
+      "6b443195793e77a26cb6c047717a3078d916b174f3e9dfe3f605a3c63915fd0a",
       "3764410991b950aae631b2a8ee62615e8141c809af4603c8db305ecbb352b11e",
       "4744c78a78a686b6d598aab9b2c81b659cefdb3b13e227c29fbf4fc6eebf1ab0",
       "a30633ebc8522fa7cb8541825e0bab58f75856a8aef889304c3ddb42fb96fa04",
-      "09cfb38fa1f42211a028e319441a74964129e307d3fcfc7e61c23b49404154cd",
-      "15930f46bb8759a3649870032915e3cd4e2a989fe213453142d78a2c4df7e6fe"
+      "09cfb38fa1f42211a028e319441a74964129e307d3fcfc7e61c23b49404154cd"
     ],
     "providers": {
       "gemini-3.1-flash-lite": 5
     },
     "article_audit": [
+      {
+        "id": "6b443195793e77a26cb6c047717a3078d916b174f3e9dfe3f605a3c63915fd0a",
+        "published_at": "2026-12-24T20:37:01+00:00",
+        "fetched_at": "2026-12-25T17:59:35.501196+00:00",
+        "analyzed_at": "2026-12-25T17:59:38.097758+00:00",
+        "relevant": true,
+        "score": 1.0,
+        "provider": "gemini-3.1-flash-lite"
+      },
       {
         "id": "3764410991b950aae631b2a8ee62615e8141c809af4603c8db305ecbb352b11e",
         "published_at": "2026-12-24T13:54:45+00:00",
@@ -80,30 +89,21 @@
         "relevant": true,
         "score": -1.0,
         "provider": "gemini-3.1-flash-lite"
-      },
-      {
-        "id": "15930f46bb8759a3649870032915e3cd4e2a989fe213453142d78a2c4df7e6fe",
-        "published_at": "2026-12-22T13:51:07+00:00",
-        "fetched_at": "2026-12-23T18:18:06.580216+00:00",
-        "analyzed_at": "2026-12-23T18:19:14.190932+00:00",
-        "relevant": true,
-        "score": -1.0,
-        "provider": "gemini-3.1-flash-lite"
       }
     ],
     "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio.",
     "role": "Contexto actual y escenario experimental separado; no modifica la predicción XGBoost evaluada."
   },
-  "news_reading": "El tono de las noticias discrepa de la tendencia mensual: conviene revisar la evidencia antes de interpretar la señal.",
+  "news_reading": "El tono de las noticias coincide con la dirección de la tendencia; no aumenta por sí mismo la probabilidad del modelo.",
   "hybrid": {
     "version": "hybrid_scenario_v1",
     "status": "applied_experimental",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-24T18:00:10.105626+00:00",
+    "generated_at": "2026-12-25T18:00:52.121084+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-24T18:00:10.023207+00:00",
+    "news_as_of": "2026-12-25T18:00:52.012145+00:00",
     "metal": "silver",
     "baseline_probabilities": {
       "Bajista": 0.3640877604484558,
@@ -111,18 +111,18 @@
       "Alcista": 0.5154716968536377
     },
     "hybrid_probabilities": {
-      "Bajista": 0.37955191135406496,
+      "Bajista": 0.35316512763500213,
       "Neutral": 0.1204405352473259,
-      "Alcista": 0.5000075459480285
+      "Alcista": 0.5263943296670913
     },
     "baseline_trend": "Alcista",
     "trend": "Alcista",
     "requested_weight": 0.15,
     "applied_weight": 0.03,
     "probability_changes": {
-      "Bajista": 0.015464150905609153,
+      "Bajista": -0.010922632813453681,
       "Neutral": 0.0,
-      "Alcista": -0.015464150905609153
+      "Alcista": 0.010922632813453625
     },
     "baseline_confidence": 0.5154716968536377,
     "signal": "Abstenerse",
@@ -147,9 +147,9 @@
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
       "relevant_articles": 5,
-      "mean_sentiment": -0.2,
+      "mean_sentiment": 0.2,
       "relevant_coverage": 1.0,
-      "transferred_probability": 0.01546415090560913,
+      "transferred_probability": 0.010922632813453674,
       "score_semantics": "Interpretación contextual de un LLM (Mistral o Gemini) o, sin LLM, tono financiero de FinBERT; no efecto causal del precio."
     },
     "limitations": [
