@@ -1,6 +1,6 @@
 {
   "metal": "silver",
-  "generated_at": "2026-12-25T18:00:52.120712+00:00",
+  "generated_at": "2026-12-26T17:01:09.492363+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -24,7 +24,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "silver",
-    "as_of": "2026-12-25T18:00:52.012145+00:00",
+    "as_of": "2026-12-26T17:01:09.388749+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -100,10 +100,10 @@
     "status": "applied_experimental",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-25T18:00:52.121084+00:00",
+    "generated_at": "2026-12-26T17:01:09.492648+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-25T18:00:52.012145+00:00",
+    "news_as_of": "2026-12-26T17:01:09.388749+00:00",
     "metal": "silver",
     "baseline_probabilities": {
       "Bajista": 0.3640877604484558,
