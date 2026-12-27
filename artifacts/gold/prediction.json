@@ -1,6 +1,6 @@
 {
   "metal": "gold",
-  "generated_at": "2026-12-26T17:01:09.378699+00:00",
+  "generated_at": "2026-12-27T17:33:41.575258+00:00",
   "origin": "2026-11-30",
   "target_month": "2026-12-31",
   "source_price_month": "2026-10-31",
@@ -25,7 +25,7 @@
   "rules": "Heurística académica v1; no calibrada con pérdidas financieras.",
   "news_context": {
     "metal": "gold",
-    "as_of": "2026-12-26T17:01:09.272399+00:00",
+    "as_of": "2026-12-27T17:33:41.488892+00:00",
     "window_days": 31,
     "requested": 5,
     "selected": 5,
@@ -33,14 +33,14 @@
     "relevant": 4,
     "pending": 0,
     "missing_articles": 0,
-    "mean_sentiment": 0.875,
+    "mean_sentiment": 0.75,
     "tone": "Positivo",
     "news_ids": [
       "6b443195793e77a26cb6c047717a3078d916b174f3e9dfe3f605a3c63915fd0a",
       "8e03e50706c6d6356e1c82af570bbcca98500421b419ed8805f680b0015b3acc",
       "064357754eb32289126bed33591e01be40c4a3275e75e8995c7326d4a26607c8",
       "c7940fe88986ccc3d03c4cf542a8eaad25ee6b13c587dbc7386d1279315b4d28",
-      "3764410991b950aae631b2a8ee62615e8141c809af4603c8db305ecbb352b11e"
+      "1703aeb2d20f8a48cdb1bc4f5b45fa7a99418448b5dcb6d86ff961957d3fa7d5"
     ],
     "providers": {
       "gemini-3.1-flash-lite": 5
@@ -83,12 +83,12 @@
         "provider": "gemini-3.1-flash-lite"
       },
       {
-        "id": "3764410991b950aae631b2a8ee62615e8141c809af4603c8db305ecbb352b11e",
-        "published_at": "2026-12-24T13:54:45+00:00",
-        "fetched_at": "2026-12-24T17:58:46.661493+00:00",
-        "analyzed_at": "2026-12-24T17:59:03.856641+00:00",
+        "id": "1703aeb2d20f8a48cdb1bc4f5b45fa7a99418448b5dcb6d86ff961957d3fa7d5",
+        "published_at": "2026-12-24T16:48:24+00:00",
+        "fetched_at": "2026-12-27T17:33:35.994305+00:00",
+        "analyzed_at": "2026-12-27T17:33:39.086136+00:00",
         "relevant": true,
-        "score": 1.0,
+        "score": 0.5,
         "provider": "gemini-3.1-flash-lite"
       }
     ],
@@ -101,10 +101,10 @@
     "status": "blocked",
     "experimental": true,
     "validated": false,
-    "generated_at": "2026-12-26T17:01:09.382397+00:00",
+    "generated_at": "2026-12-27T17:33:41.578569+00:00",
     "base_origin": "2026-11-30",
     "target_month": "2026-12-31",
-    "news_as_of": "2026-12-26T17:01:09.272399+00:00",
+    "news_as_of": "2026-12-27T17:33:41.488892+00:00",
     "metal": "gold",
     "baseline_probabilities": {
       "Bajista": 0.28441423177719116,
@@ -149,7 +149,7 @@
       "formula": "h=(1-a)*p+a*q; a=peso*(relevantes/5)*abs(sentimiento)",
       "neutral_probability": "Se conserva la probabilidad Neutral del modelo base.",
       "relevant_articles": 4,
-      "mean_sentiment": 0.875
+      "mean_sentiment": 0.75
     },
     "limitations": [
       "Escenario experimental con probabilidades orientativas: no fue entrenado ni validado temporalmente.",
